@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zomato-style Food Delivery UI</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#">zomato</a>
+    <button class="location"><span class="pin">●</span> Ghazipur <span class="chevron">⌄</span></button>
+    <nav class="main-nav">
+      <a class="active" href="#delivery">Delivery</a>
+      <a href="#dining">Dining Out</a>
+      <a href="#events">Live Events</a>
+      <a href="#nightlife">Nightlife</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="search-icon" aria-label="Search">⌕</button>
+      <button class="login">Tulsi</button>
+      <button class="Sign up">Gupta</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="delivery">
+      <div class="hero-copy">
+        <p class="eyebrow">GOOD FOOD. GOOD MOOD.</p>
+        <h1>Food made<br><span>better,</span> together</h1>
+        <p class="hero-subtitle">Order from the best restaurants near you</p>
+        <form class="searchbar" onsubmit="event.preventDefault(); alert('Search UI demo — connect this to your restaurant data.');">
+          <span class="search-pin">●</span>
+          <input type="search" placeholder="Search for restaurants, cuisines or dishes..." aria-label="Search restaurants" />
+          <button type="submit">Search</button>
+        </form>
+      </div>
+      <div class="hero-photo" role="img" aria-label="Burger and fries"></div>
+    </section>
+
+    <section class="quick-links" aria-label="Explore services">
+      <a class="quick-card" href="#restaurants"><span>🛵</span>Fast Delivery</a>
+      <a class="quick-card" href="#dining"><span>🍴</span>Dining Out</a>
+      <a class="quick-card" href="#nightlife"><span>🎩</span>Nightlife</a>
+      <a class="quick-card" href="#events"><span>🗓️</span>Live Events</a>
+      <a class="quick-card" href="#gold"><span>🎁</span>Zomato Gold</a>
+      <a class="quick-card" href="#collections"><span>❤️</span>Collections</a>
+      <a class="quick-card" href="#offers"><span>％</span>Offers</a>
+    </section>
+
+    <section class="section categories" id="collections">
+      <div class="section-heading">
+        <h2>Explore Categories</h2>
+        <a href="#categories">See all <span>→</span></a>
+      </div>
+      <div class="category-grid">
+        <a class="category-card"><img src="assets/pizza.jpg" alt="Pizza"><span>Pizza</span></a>
+        <a class="category-card"><img src="assets/burger.jpg" alt="Burger"><span>Burger</span></a>
+        <a class="category-card"><img src="assets/biryani.jpg" alt="Biryani"><span>Biryani</span></a>
+        <a class="category-card"><img src="assets/chinese.jpg" alt="Chinese"><span>Chinese</span></a>
+        <a class="category-card"><img src="assets/south-indian.jpg" alt="South Indian"><span>South Indian</span></a>
+        <a class="category-card"><img src="assets/north-indian.jpg" alt="North Indian"><span>North Indian</span></a>
+        <a class="category-card"><img src="assets/snacks.jpg" alt="Snacks"><span>Snacks</span></a>
+        <a class="category-card"><img src="assets/desserts.jpg" alt="Desserts"><span>Desserts</span></a>
+        <a class="category-card"><img src="assets/beverages.jpg" alt="Beverages"><span>Beverages</span></a>
+        <a class="category-card"><img src="assets/healthy-food.jpg" alt="Healthy food"><span>Healthy Food</span></a>
+      </div>
+    </section>
+
+    <section class="section restaurants" id="restaurants">
+      <div class="section-heading">
+        <h2>Top Restaurants Near You</h2>
+        <a href="#restaurants">See all <span>→</span></a>
+      </div>
+      <div class="restaurant-grid">
+        <article class="restaurant-card">
+          <div class="restaurant-image biryani"><img src="assets/restaurant-biryani.jpg" alt="Biryani"><span class="rating">4.5 ★</span></div>
+          <div class="restaurant-info"><div class="restaurant-title"><h3>Biryani House</h3><button aria-label="Save">♡</button></div><p>Biryani, North Indian</p><div class="meta"><span>◷ 30–40 mins</span><span>₹49 for two</span></div></div>
+        </article>
+        <article class="restaurant-card">
+          <div class="restaurant-image pizza"><img src="assets/restaurant-pizza.jpg" alt="Pizza"><span class="rating">4.3 ★</span></div>
+          <div class="restaurant-info"><div class="restaurant-title"><h3>Pizza Hut</h3><button aria-label="Save">♡</button></div><p>Pizza, Italian</p><div class="meta"><span>◷ 30–45 mins</span><span>₹99 for two</span></div></div>
+        </article>
+        <article class="restaurant-card">
+          <div class="restaurant-image burger"><img src="assets/restaurant-burger.jpg" alt="Burger"><span class="rating">4.4 ★</span></div>
+          <div class="restaurant-info"><div class="restaurant-title"><h3>Burger King</h3><button aria-label="Save">♡</button></div><p>Burger, Fast Food</p><div class="meta"><span>◷ 25–40 mins</span><span>₹79 for two</span></div></div>
+        </article>
+        <article class="restaurant-card">
+          <div class="restaurant-image dosa"><img src="assets/restaurant-dosa.jpg" alt="Dosa"><span class="rating">4.6 ★</span></div>
+          <div class="restaurant-info"><div class="restaurant-title"><h3>Dosa Plaza</h3><button aria-label="Save">♡</button></div><p>South Indian</p><div class="meta"><span>◷ 20–35 mins</span><span>₹69 for two</span></div></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="gold-banner" id="gold">
+      <div class="gold-logo">👑 <strong>zomato<span>gold</span></strong></div>
+      <div class="gold-copy"><h2>Get exclusive benefits</h2><p>Extra savings, priority delivery and more!</p></div>
+      <a class="gold-button" href="#gold">Explore Gold <span>→</span></a>
+      <img src="assets/gold-food.jpg" alt="A spread of food" />
+    </section>
+  </main>
+  <footer><span>zomato</span> <p>Discover great food around you.</p></footer>
+</body>
+</html>
